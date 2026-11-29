@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
 
 - Bundles NetScanner v1.8.0. Port scans find open ports that hosts which
   drop or rate-limit probes used to hide (a router's DNS port, for

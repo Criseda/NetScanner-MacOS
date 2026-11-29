@@ -3,8 +3,8 @@
 // too, so nothing else may restate these values.
 
 // The app release (CFBundleShortVersionString / CFBundleVersion).
-MARKETING_VERSION = 0.1.0
-CURRENT_PROJECT_VERSION = 1
+MARKETING_VERSION = 0.2.0
+CURRENT_PROJECT_VERSION = 2
 
 // The bundled ns engine: its NetScanner release tag, and the SHA-256 of
 // that release's macos-arm64.zip and macos-x86_64.zip. fetch-engine.sh
