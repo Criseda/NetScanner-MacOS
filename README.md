@@ -1,5 +1,13 @@
 # NetScanner for macOS
 
+> [!IMPORTANT]
+> **This app has moved to
+> [Criseda/NetScanner](https://github.com/Criseda/NetScanner/tree/main/apps/macos)**,
+> together with the engine and the Windows app. New versions, from 2.0.0
+> on, are [released there](https://github.com/Criseda/NetScanner/releases),
+> and so is the place for issues and pull requests. This repository is
+> no longer updated. The releases up to 0.2.0 stay here.
+
 [![CI](https://github.com/Criseda/NetScanner-MacOS/actions/workflows/ci.yml/badge.svg)](https://github.com/Criseda/NetScanner-MacOS/actions/workflows/ci.yml)
 ![macOS](https://img.shields.io/badge/macOS-26%2B-blue)
 ![Swift](https://img.shields.io/badge/Swift-6-orange?logo=swift)
